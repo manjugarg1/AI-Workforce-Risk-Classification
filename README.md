@@ -1,207 +1,150 @@
-# 🤖 AI Workforce Displacement Risk Classification
+# 🤖 AI Workforce Risk Classification
 
-> A Machine Learning based web application that predicts workforce displacement risk caused by Artificial Intelligence and Automation.
-
----
-
-## 📌 Overview
-
-Artificial Intelligence is rapidly transforming industries worldwide. While AI improves productivity, it also creates the possibility of workforce displacement.
-
-This project predicts whether a workforce belongs to:
-
-- 🟢 Low Risk
-- 🟡 Medium Risk
-- 🔴 High Risk
-
-using economic indicators, AI adoption statistics and workforce information.
-
-The model has been deployed using **Streamlit** to provide an interactive prediction interface.
+A machine learning project that predicts workforce displacement risk based on AI adoption and workforce-related indicators. The application uses a Logistic Regression model and an interactive Streamlit interface for real-time prediction.
 
 ---
 
-# 🚀 Features
+## Project Overview
 
-✔ Data Cleaning
+Artificial Intelligence is transforming industries and changing workforce demands. This project predicts the level of workforce displacement risk using AI adoption and workforce-related indicators.
 
-✔ Exploratory Data Analysis
-
-✔ Feature Engineering
-
-✔ Logistic Regression
-
-✔ Decision Tree
-
-✔ Random Forest
-
-✔ K-Nearest Neighbors
-
-✔ Model Comparison
-
-✔ Prediction Confidence
-
-✔ Probability Visualization
-
-✔ Streamlit Web Application
+The application allows users to enter workforce statistics and instantly predicts whether the displacement risk is **Low**, **Medium**, or **High**.
 
 ---
 
-# 📂 Dataset
+## Objectives
 
-**AI Workforce Displacement Global Dataset (2020–2026)**
-
-Dataset includes:
-
-- Country
-- Region
-- Income Group
-- Industry Sector
-- AI Adoption Index
-- Automation Risk Score
-- GDP Per Capita
-- AI Tool Adoption
-- Government AI Policy
-- Workforce Statistics
-
-Target Variable
-
-**Risk_Level**
-
-- Low
-- Medium
-- High
+- Predict workforce displacement risk using Machine Learning.
+- Build an interactive web application using Streamlit.
+- Demonstrate a complete machine learning workflow from preprocessing to deployment.
+- Provide an easy-to-use prediction interface.
 
 ---
 
-# 🛠 Technologies Used
+## Dataset
+
+The dataset contains AI and workforce-related features, including:
+
+- AI Adoption Level
+- AI Investment
+- Automation Rate
+- AI Skill Gap
+- Workforce Size
+- Reskilling Programs
+- Female Workforce Percentage
+- AI Wage Premium
+- Job Displacement Statistics
+- Industry and Country Information
+
+**Target Variable**
+
+- Workforce Risk Level (Low / Medium / High)
+
+---
+
+## Machine Learning Workflow
+
+1. Data Collection
+2. Data Cleaning
+3. Exploratory Data Analysis (EDA)
+4. Feature Engineering
+5. Data Preprocessing
+6. Model Training
+7. Model Evaluation
+8. Model Serialization using Pickle
+9. Streamlit Deployment
+
+---
+
+## Technologies Used
 
 - Python
 - Pandas
 - NumPy
+- Scikit-learn
+- Streamlit
 - Matplotlib
 - Seaborn
-- Scikit-Learn
-- Streamlit
 - Pickle
 
 ---
 
-# 🤖 Machine Learning Models
+## Project Structure
 
-| Model | Accuracy |
-|--------|----------|
-| Logistic Regression | **90.5%** |
-| Random Forest | **90.0%** |
-| KNN | **88.4%** |
-| Decision Tree | **86.3%** |
-
-### ✅ Best Model
-
-**Logistic Regression**
-
----
-
-# 📈 Workflow
-
-```
-Data Collection
-        ↓
-Data Cleaning
-        ↓
-EDA
-        ↓
-Feature Engineering
-        ↓
-Train-Test Split
-        ↓
-Model Training
-        ↓
-Model Evaluation
-        ↓
-Best Model Selection
-        ↓
-Streamlit Deployment
-```
-
----
-
-# 📷 Application Screenshots
-
-## 🏠 Home Page
-
-![Home](images/home_page.png)
-
----
-
-## 📝 Input Form
-
-![Input](images/input_form.png)
-
----
-
-## 🔴 High Risk Prediction
-
-![High](images/high_risk.png)
-
----
-
-## 🟡 Medium Risk Prediction
-
-![Medium](images/medium_risk.png)
-
----
-
-## 🟢 Low Risk Prediction
-
-![Low](images/low_risk.png)
-
----
-
-# 📁 Project Structure
-
-```
-AI-Workforce-Risk-Classification
+```text
+AI-Workforce-Risk-Classification/
 │
-├── data
-│
-├── images
-│
-├── models
-│
-├── notebook
-│
-├── reports
-│
+├── data/
+├── images/
+│   ├── home_page.png
+│   ├── input_form.png
+│   ├── high_risk.png
+│   ├── medium_risk.png
+│   └── low_risk.png
+├── models/
+│   └── best_model.pkl
+├── notebook/
+│   └── AI_Workforce_Risk_Classification.ipynb
 ├── app.py
-│
-├── README.md
-│
-└── requirements.txt
+├── requirements.txt
+└── README.md
 ```
 
 ---
 
-# ⚙ Installation
+## Application Preview
+
+### Home Page
+
+![Home Page](images/home_page.png)
+
+---
+
+### Prediction Input Form
+
+![Input Form](images/input_form.png)
+
+---
+
+### High Risk Prediction
+
+![High Risk](images/high_risk.png)
+
+---
+
+### Medium Risk Prediction
+
+![Medium Risk](images/medium_risk.png)
+
+---
+
+### Low Risk Prediction
+
+![Low Risk](images/low_risk.png)
+
+---
+
+## Installation
 
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/AI-Workforce-Risk-Classification.git
+git clone https://github.com/manjugarg1/AI-Workforce-Risk-Classification.git
 ```
 
-Move inside project
+Go to the project folder
 
 ```bash
 cd AI-Workforce-Risk-Classification
 ```
 
-Install libraries
+Install the required packages
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the application
+Run the Streamlit application
 
 ```bash
 streamlit run app.py
@@ -209,22 +152,48 @@ streamlit run app.py
 
 ---
 
-# 🎯 Future Scope
+## Model Information
 
-- Cloud Deployment
-- Explainable AI (SHAP)
-- Real-Time Prediction
-- Dashboard Analytics
-- REST API Integration
+| Property | Value |
+|----------|-------|
+| Algorithm | Logistic Regression |
+| Problem Type | Multi-class Classification |
+| Saved Model | Pickle (.pkl) |
+| Interface | Streamlit |
 
 ---
 
-# 👩‍💻 Developer
+## Features
+
+- Interactive Streamlit interface
+- Real-time workforce risk prediction
+- Clean and responsive UI
+- Logistic Regression classifier
+- Organized project structure
+- Easy deployment
+
+---
+
+## Future Improvements
+
+- Compare multiple machine learning models
+- Improve prediction accuracy with hyperparameter tuning
+- Add feature importance visualization
+- Deploy using Docker or cloud services
+- Connect to a live database for dynamic predictions
+
+---
+
+## Author
 
 **Manju Garg**
 
-B.Tech Computer Science & Engineering (AI & ML)
+B.Tech Computer Science Engineering (Artificial Intelligence & Machine Learning)
 
-Machine Learning Project (2026)
+GitHub: https://github.com/manjugarg1
 
 ---
+
+## License
+
+This project was developed for educational and academic purposes.
